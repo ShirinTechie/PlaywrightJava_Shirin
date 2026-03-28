@@ -1,0 +1,30 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+# Maven wrapper jar file (can be regenerated from source)
+.mvn/wrapper/maven-wrapper.jar
+
+# Eclipse
+.classpath
+.project
+# Eclipse m2e (Maven integration for Eclipse) generated files
+.settings/
+
+# Java-specific
+*.class
+
+# General/OS-specific
+# Log file
+*.log*
+# Temporary files
+*~
+# Mac OS
+.DS_Store
+# Windows
+Thumbs.db
